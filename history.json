@@ -1,0 +1,166 @@
+[
+  {
+    "timestamp": "2026-05-13 17:25",
+    "site": "danbooru",
+    "tags": "ha_(hayashida-yo-u)",
+    "pages": "1–5",
+    "size": "original",
+    "output": "downloads",
+    "downloaded": 89,
+    "skipped": 0,
+    "failed": 0
+  },
+  {
+    "timestamp": "2026-05-13 17:14",
+    "site": "danbooru",
+    "tags": "nito_me",
+    "pages": "1–3",
+    "size": "original",
+    "output": "downloads",
+    "downloaded": 44,
+    "skipped": 0,
+    "failed": 4
+  },
+  {
+    "timestamp": "2026-05-13 17:07",
+    "site": "danbooru",
+    "tags": "maku_(l-u)",
+    "pages": "1–6",
+    "size": "original",
+    "output": "downloads",
+    "downloaded": 8,
+    "skipped": 94,
+    "failed": 0
+  },
+  {
+    "timestamp": "2026-05-13 17:04",
+    "site": "danbooru",
+    "tags": "maku_(l-u)",
+    "pages": "6–6",
+    "size": "original",
+    "output": "downloads",
+    "downloaded": 2,
+    "skipped": 0,
+    "failed": 0
+  },
+  {
+    "timestamp": "2026-05-13 16:11",
+    "site": "danbooru",
+    "tags": "asou_(asabu202)",
+    "pages": "1–16",
+    "size": "original",
+    "output": "downloads",
+    "downloaded": 297,
+    "skipped": 0,
+    "failed": 17
+  },
+  {
+    "timestamp": "2026-05-13 15:42",
+    "site": "danbooru",
+    "tags": "camonome",
+    "pages": "1–36",
+    "size": "original",
+    "output": "downloads",
+    "downloaded": 693,
+    "skipped": 0,
+    "failed": 17
+  },
+  {
+    "timestamp": "2026-05-12 16:39",
+    "site": "danbooru",
+    "tags": "sandtiage",
+    "pages": "1–3",
+    "size": "original",
+    "output": "downloads",
+    "downloaded": 41,
+    "skipped": 0,
+    "failed": 0
+  },
+  {
+    "timestamp": "2026-05-12 16:12",
+    "site": "danbooru",
+    "tags": "gustav_(telomere_na)",
+    "pages": "1–25",
+    "size": "original",
+    "output": "downloads",
+    "downloaded": 487,
+    "skipped": 0,
+    "failed": 2
+  },
+  {
+    "timestamp": "2026-05-12 14:27",
+    "site": "danbooru",
+    "tags": "yuriyurisuki",
+    "pages": "1–3",
+    "size": "original",
+    "output": "downloads",
+    "downloaded": 16,
+    "skipped": 30,
+    "failed": 0
+  },
+  {
+    "timestamp": "2026-05-12 14:27",
+    "site": "danbooru",
+    "tags": "yuriyurisuki",
+    "pages": "1–3",
+    "size": "large",
+    "output": "downloads",
+    "downloaded": 46,
+    "skipped": 0,
+    "failed": 0
+  },
+  {
+    "timestamp": "2026-05-07 15:58",
+    "site": "danbooru",
+    "tags": "gorgeous_mushroom",
+    "pages": "1–27",
+    "size": "original",
+    "output": "downloads",
+    "downloaded": 527,
+    "skipped": 0,
+    "failed": 4
+  },
+  {
+    "timestamp": "2026-05-07 15:23",
+    "site": "danbooru",
+    "tags": "aoi_sakura_(seak5545)",
+    "pages": "1–18",
+    "size": "original",
+    "output": "downloads",
+    "downloaded": 339,
+    "skipped": 0,
+    "failed": 3
+  },
+  {
+    "timestamp": "2026-05-07 15:15",
+    "site": "danbooru",
+    "tags": "greatm8",
+    "pages": "1–42",
+    "size": "large",
+    "output": "downloads",
+    "downloaded": 805,
+    "skipped": 0,
+    "failed": 24
+  },
+  {
+    "timestamp": "2026-05-07 14:43",
+    "site": "danbooru",
+    "tags": "winter_(winterinkoakuma)",
+    "pages": "1–10",
+    "size": "original",
+    "output": "downloads",
+    "downloaded": 184,
+    "skipped": 0,
+    "failed": 3
+  },
+  {
+    "timestamp": "2026-05-07 12:00",
+    "tags": "x4824",
+    "pages": "1–11",
+    "size": "original",
+    "output": "downloads/x4824",
+    "downloaded": 206,
+    "skipped": 0,
+    "failed": 1
+  }
+]

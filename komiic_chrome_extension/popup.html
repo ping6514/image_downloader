@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, sans-serif;
+      width: 300px;
+      padding: 16px;
+      background: #1a1a2e;
+      color: #eee;
+    }
+    h2 { font-size: 16px; margin-bottom: 4px; color: #e94560; }
+    .info { font-size: 12px; color: #aaa; margin-bottom: 10px; }
+    .count { font-size: 28px; font-weight: bold; color: #53d8fb; }
+
+    label { font-size: 12px; color: #aaa; display: block; margin: 10px 0 4px; }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 6px 8px;
+      background: #0f3460;
+      border: 1px solid #333;
+      border-radius: 4px;
+      color: #eee;
+      font-size: 13px;
+    }
+
+    .folder-row {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+    .folder-row span {
+      flex: 1;
+      font-size: 12px;
+      color: #53d8fb;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .btn-sm {
+      padding: 5px 10px;
+      background: #0f3460;
+      color: #eee;
+      border: 1px solid #444;
+      border-radius: 4px;
+      font-size: 12px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn-sm:hover { border-color: #53d8fb; }
+
+    button#dl-btn {
+      margin-top: 14px;
+      width: 100%;
+      padding: 10px;
+      background: #e94560;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button#dl-btn:disabled { background: #555; cursor: default; }
+
+    #progress { margin-top: 10px; font-size: 12px; color: #aaa; min-height: 18px; }
+    .bar-wrap { margin-top: 8px; background: #0f3460; border-radius: 4px; height: 6px; display: none; }
+    .bar { height: 6px; background: #e94560; border-radius: 4px; width: 0%; transition: width 0.15s; }
+    #error { color: #ff6b6b; font-size: 12px; margin-top: 8px; }
+    #not-chapter { font-size: 13px; color: #aaa; text-align: center; padding: 20px 0; }
+  </style>
+</head>
+<body>
+  <h2>Komiic Downloader</h2>
+
+  <div id="main" style="display:none">
+    <div class="info" id="chapter-info"></div>
+    <div><span class="count" id="img-count">0</span> 張圖片</div>
+
+    <label>儲存位置</label>
+    <div class="folder-row">
+      <span id="folder-path">（未選擇）</span>
+      <button class="btn-sm" id="choose-folder">選擇資料夾</button>
+    </div>
+
+    <label>子資料夾名稱</label>
+    <input type="text" id="subfolder" placeholder="comic_957_ch56886">
+
+    <button id="dl-btn" disabled>⬇ 開始下載</button>
+    <div class="bar-wrap" id="bar-wrap"><div class="bar" id="bar"></div></div>
+    <div id="progress"></div>
+    <div id="error"></div>
+  </div>
+
+  <div id="not-chapter">請先開啟 komiic.com 的章節頁面</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
